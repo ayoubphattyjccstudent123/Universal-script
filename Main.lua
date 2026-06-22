@@ -1,9 +1,4 @@
---[[
-	=========================================================
-	 KEY SYSTEM GUI
-	 A clean, modern key-check interface for Roblox.
-	 Put this in a LocalScript (e.g. StarterPlayerScripts).
-	=========================================================
+
 
 	HOW TO EDIT:
 	- Change `Config.ValidKeys` to whatever key(s) should unlock the script.
